@@ -11,3 +11,9 @@ _site/
 .cache/
 huggingface/
 temp/
+
+# file sementara Word/Office dan arsip duplikat
+~$*
+*.rar
+# draf lama laporan sebelum diganti FinPD_2401020003
+docs/FinPD_NIM.*
